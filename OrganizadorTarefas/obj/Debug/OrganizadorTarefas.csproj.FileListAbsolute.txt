@@ -1,0 +1,8 @@
+C:\Users\etec\source\repos\OrganizadorTarefas\OrganizadorTarefas\bin\Debug\OrganizadorTarefas.exe.config
+C:\Users\etec\source\repos\OrganizadorTarefas\OrganizadorTarefas\bin\Debug\OrganizadorTarefas.exe
+C:\Users\etec\source\repos\OrganizadorTarefas\OrganizadorTarefas\bin\Debug\OrganizadorTarefas.pdb
+C:\Users\etec\source\repos\OrganizadorTarefas\OrganizadorTarefas\obj\Debug\OrganizadorTarefas.csproj.AssemblyReference.cache
+C:\Users\etec\source\repos\OrganizadorTarefas\OrganizadorTarefas\obj\Debug\OrganizadorTarefas.csproj.SuggestedBindingRedirects.cache
+C:\Users\etec\source\repos\OrganizadorTarefas\OrganizadorTarefas\obj\Debug\OrganizadorTarefas.csproj.CoreCompileInputs.cache
+C:\Users\etec\source\repos\OrganizadorTarefas\OrganizadorTarefas\obj\Debug\OrganizadorTarefas.exe
+C:\Users\etec\source\repos\OrganizadorTarefas\OrganizadorTarefas\obj\Debug\OrganizadorTarefas.pdb
